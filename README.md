@@ -1,11 +1,20 @@
-# Igor Nascimento
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Igor Nascimento, desenvolvedor backend e estudante de Ciência da Computação">
+</p>
 
-**Desenvolvedor Backend · C++, Algoritmos e Sistemas de Alta Performance**<br>
-*Goiânia/GO · Brasil | Ciência da Computação na PUC Goiás | 🇧🇷 Português · 🇺🇸 English (B2)*
+<p align="center">
+  <img src="assets/typing.svg" width="100%" alt="C++, algoritmos e alta performance. Estruturas de dados, programação paralela com OpenMP e MPI. Professor particular de programação.">
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-igorkolow-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igorkolow/)
-[![Gmail](https://img.shields.io/badge/Email-igornascimento0765%40gmail.com-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:igornascimento0765@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-KolowEX-2E1065?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KolowEX)
+<p align="center">
+  <a href="https://www.linkedin.com/in/igorkolow/"><img src="https://img.shields.io/badge/LinkedIn-igorkolow-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:igornascimento0765@gmail.com"><img src="https://img.shields.io/badge/Email-igornascimento0765%40gmail.com-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/KolowEX"><img src="https://img.shields.io/badge/GitHub-KolowEX-2E1065?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
+
+<p align="center">
+  <sub>Goiânia/GO · Brasil · Ciência da Computação na PUC Goiás · 🇧🇷 Português · 🇺🇸 English (B2)</sub>
+</p>
 
 ---
 
@@ -44,9 +53,9 @@ Também sou **professor particular de programação**, planejando aulas sob medi
 ![OpenMP](https://img.shields.io/badge/OpenMP-4C1D95?style=for-the-badge)
 ![MPI](https://img.shields.io/badge/MPI-4C1D95?style=for-the-badge)
 
-## Campo minado de commits
+## Campo minado jogando sozinho
 
-Cada dia **sem commit** é uma mina escondida. Cada dia **com commit** vira um tile aberto, com o número de minas vizinhas. Se hoje ainda está sem commit, a bandeira fica piscando até eu desarmar. 🚩
+Um bot joga campo minado no meu calendário de commits, em loop: ele deduz, marca as bandeiras e limpa o campo inteiro, e aí recomeça. Dias **com commit** são sempre seguros (quanto mais commits, mais forte o tile). Os dias **sem commit** são o terreno minado, e cerca de 18% do tabuleiro vira mina. A partida muda todo dia, gerada automaticamente.
 
 <p align="center">
   <img src="assets/minesweeper.svg" width="100%" alt="Campo minado feito com o calendário de commits do KolowEX">
