@@ -1,0 +1,33 @@
+name: Campo minado de commits
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # todo dia, 03:00 no horario de Brasilia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar o SVG
+        env:
+          # Para contar tambem commits de repositorios privados, crie um PAT com
+          # escopo read:user e salve como secret PROFILE_TOKEN; senao usa o token padrao.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/minesweeper.py --user KolowEX --out assets/minesweeper.svg
+
+      - name: Commitar se mudou
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/minesweeper.svg
+          git diff --staged --quiet || (git commit -m "chore: atualiza campo minado" && git push)
